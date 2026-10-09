@@ -1,5 +1,5 @@
 ---
-title: "`purrr` and List Columnns"
+title: "`purrr` and List Columns"
 format: html
 toc: TRUE
 editor_options: 

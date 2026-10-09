@@ -150,7 +150,7 @@ pmap(list(my_list, my_list_2, my_list_3),
 
 # `walk()`
 
-- `walk()` allows you to use a side-effect function but return the original data
+- `walk()` allows you to use a side-effect function but returns the original data
 
 ```{r, out.width = '200px', fig.align='center'}
 #just apply the function

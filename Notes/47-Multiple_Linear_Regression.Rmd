@@ -531,7 +531,7 @@ Big Idea: Trying to find the line, plane, saddle, etc. **of best fit** through p
 
         - `y ~ x1 + x2` gives $E(Y|x_1, x_2) = \beta_0+\beta_1x_1+\beta_2x_2$
 
-        - `:` for interactions, `y ~ x1 + x2 + x1*x2` gives $E(Y|x_1, x_2) = \beta_0+\beta_1x_1+\beta_2x_2+\beta_3x_3$
+        - `:` for interactions, `y ~ x1 + x2 + x1:x2` gives $E(Y|x_1, x_2) = \beta_0+\beta_1x_1+\beta_2x_2+\beta_3x_1x_2$
     
         - `*` denotes factor crossing: `a*b` is interpreted as `a + b + a:b`
 

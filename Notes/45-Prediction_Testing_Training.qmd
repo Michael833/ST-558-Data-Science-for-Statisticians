@@ -14,7 +14,7 @@ Let's break down this process into a few steps.
 
 ## Predictive Modeling Idea
 
-First we'll choose a form for a model. The types of models to consider often depends on the subject matter at hand. In this course, we'll cover a few general types (or families) of models.
+First we'll choose a form for a model. The types of models to consider often depend on the subject matter at hand. In this course, we'll cover a few general types (or families) of models.
 
 Once we've chosen a model type, we **fit** the model using some algorithm. Usually, we can write this fitting process in terms of minimizing some **loss** function.
 
@@ -78,7 +78,8 @@ If you are familiar with maximum likelihood, the estimated $\beta$'s turn out to
 
     -   $\mbox{Model 1: log_selling_price = intercept + slope*year + Error}$
     -   $\mbox{Model 2: log_selling_price = intercept + slope*log_km_driven + Error}$
-    -   $\mbox{Model 3: log_selling_price = intercept + slope*log_km_driven + slope*year + Error}$
+    -   $\mbox{Model 3: log_selling_price = intercept + slope*log_km_driven + slope*year + Error}$ 
+    ## On website, this final "+ Error" does not appear. I think it's too wide.
 
 We can split the data randomly into a training set and a testing set. There are a lot of ways to do this. We'll use the `rsample::initial_split()` function.
 

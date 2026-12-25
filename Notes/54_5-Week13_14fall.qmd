@@ -6,9 +6,7 @@ editor_options:
   chunk_output_type: inline
 ---
 
-This wraps up the content for weeks 11 & 12. Now we require some practice! You should head back to our <a href = "https://wolfware.ncsu.edu/" target = "_blank">Moodle site</a> to check out your assessment for this week.
-
-This wraps up the content for week 10. Now we require some practice! You should head back to our <a href = "https://wolfware.ncsu.edu/" target = "_blank">Moodle site</a> to check out your assessment for this week.
+This wraps up the content for weeks 12 & 13. Now we require some practice! You should head back to our <a href = "https://wolfware.ncsu.edu/" target = "_blank">Moodle site</a> to check out your assessment for this week.
 
 We are on the home stretch! It's time to get back into more computing content. Specifically, we are going to learn more about:
 
@@ -20,7 +18,7 @@ In previous material, we learned how to work with APIs. Now, we are going to cre
 Docker is an open-source platform that enables developers to automate the deployment, scaling, and management of applications by using containers. For the purposes of this course, we are going to use static docker images that already contain items for us, and build on top of them. 
 
 
-## Week 11 (Optional) Additional Readings/Learning Materials
+## Week 14 (Optional) Additional Readings/Learning Materials
 
 <ul>
   <li>API/Docker article - <a

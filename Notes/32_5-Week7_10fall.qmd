@@ -39,7 +39,7 @@ These next few weeks are all about Shiny! This is one of my favorite topics in 5
 
 ## Weeks 8, 9, & 10 Learning Objectives
 
-Upon completion of these two weeks, students will be able to:
+Upon completion of these three weeks, students will be able to:
 
 1.  outline the creation of a shiny app
 

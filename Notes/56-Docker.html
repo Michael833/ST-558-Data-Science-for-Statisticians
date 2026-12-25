@@ -291,7 +291,7 @@ Steps:
 - May want [additional functionality via options](https://docs.docker.com/engine/reference/commandline/run/)! To access a local directory, we can mount the current working directory of our terminal:
 
     + (Windows via command prompt) &lt;br&gt;
-    `docker run --rm -ti -e DISABLE_AUTH=true -p 127.0.0.1:8888:8888 %cd%:/home/rstudio/work rocker/rstudio`
+    `docker run --rm -ti -e DISABLE_AUTH=true -p 127.0.0.1:8888:8888 -v %cd%:/home/rstudio/work rocker/rstudio`
     + (Mac via terminal) &lt;br&gt;
     `docker run --rm -ti -e DISABLE_AUTH=true -p 127.0.0.1:8888:8888 -v ${PWD}:/home/rstudio/work rocker/rstudio`
     

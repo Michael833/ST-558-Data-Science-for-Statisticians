@@ -143,7 +143,7 @@ knitr::include_graphics("img/bootstrap-sample.png")
 
 - Create many bootstrap (re)samples, $j = 1,..., B$
 
-- Fit tress to each (re)sample
+- Fit trees to each (re)sample
 
     + Have $B$ fitted trees
     
@@ -154,7 +154,7 @@ knitr::include_graphics("img/bootstrap-sample.png")
 
 - Create many bootstrap (re)samples, $j = 1,..., B$
 
-- Fit tress to each (re)sample
+- Fit trees to each (re)sample
 
     + Have $B$ fitted trees
 
@@ -168,7 +168,7 @@ knitr::include_graphics("img/bootstrap-sample.png")
 
 - Create many bootstrap (re)samples, $j = 1,..., B$
 
-- Fit tress to each (re)sample
+- Fit trees to each (re)sample
 
     + Have $B$ fitted trees
 
@@ -189,7 +189,7 @@ knitr::include_graphics("img/bootstrap-sample.png")
 
 - Create many bootstrap (re)samples, $j = 1,..., B$
 
-- Fit tress to each (re)sample
+- Fit trees to each (re)sample
 
     + Have $B$ fitted trees
 
@@ -543,7 +543,7 @@ rf_final_fit <- rf_final_wkf |>
 
 ```{r}
 LR_final_fit |> collect_metrics()
-bag_final_fit |> collect_metrics()
+bag_final_fit |> collect_metrics()   # The results from these two models (throughout) are not exactly lining up with your video. Maybe that's due to the change in the "metric = " parameters, or maybe something else changed? For example, the best RF has two parameters now, but your video shows 3, with different RMSE and accuracy values.
 rf_final_fit |> collect_metrics()
 ```
 
